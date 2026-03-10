@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<h3>Geely Emgrand Luxury</h3>
+<p>SRP: ₱949,000</p>
+</div>
+
+<div class="card">
+<h3>Geely Okavango Elite</h3>
+<p>SRP: ₱1,368,000</p>
+</div>
+
+<div class="card">
+<h3>Geely EX5 Max</h3>
+<p>SRP: ₱1,799,000</p>
+</div>
+
+<div class="card">
+<h3>Geely EX5 Max EM-i</h3>
+<p>SRP: ₱1,468,000</p>
+</div>
+
+<div class="card">
+<h3>Geely EX5 Pro EM-i</h3>
+<p>SRP: ₱1,288,000</p>
+</div>
+
+</div>
+
+<div class="container" id="loan">
+<h2>Car Loan Application</h2>
+<form action="https://formspree.io/f/your-email" method="POST">
+
+<h3>Applicant Information</h3>
+<input name="Unit to Apply" placeholder="Unit to Apply">
+<input name="DP" placeholder="% Downpayment">
+<input name="Email" placeholder="Email Address">
+<input name="LastName" placeholder="Last Name">
+<input name="FirstName" placeholder="First Name">
+<input name="MiddleName" placeholder="Middle Name">
+<input name="Birthday" placeholder="Birthday">
+<input name="CivilStatus" placeholder="Civil Status">
+<input name="Dependents" placeholder="No. of Dependents">
+<input name="Nationality" placeholder="Nationality">
+<input name="Gender" placeholder="Gender">
+<input name="Mobile" placeholder="Mobile Number">
+<input name="TIN" placeholder="Taxpayer ID">
+<textarea name="Address" placeholder="Complete Home Address"></textarea>
+
+<h3>Work Profile</h3>
+<input name="Employer" placeholder="Employer/Business Name">
+<input name="Position" placeholder="Position">
+<input name="OfficeAddress" placeholder="Office Address">
+<input name="OfficeTel" placeholder="Office Tel">
+<input name="EmploymentLength" placeholder="Length of Employment">
+<input name="Income" placeholder="Monthly Income">
+<input name="Bank" placeholder="Bank">
+<input name="Branch" placeholder="Branch">
+
+<h3>Co-Maker</h3>
+<input name="CoMakerName" placeholder="Co-Maker Name">
+<input name="CoMakerContact" placeholder="Contact Number">
+
+<button type="submit">Submit Application</button>
+
+</form>
+</div>
+
+<div class="container" id="contact">
+<h2>Contact Me</h2>
+<p>Email: your-email@gmail.com</p>
+<p>Facebook / WhatsApp chat available.</p>
+</div>
+
+<a class="chat-box" href="https://wa.me/639XXXXXXXXX">Chat Now</a>
+
+</body>
+</html>
